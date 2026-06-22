@@ -1,0 +1,1368 @@
+2025-09-26 17:19:50 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Register Surat Keluar (3)
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 123456
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Pencairan ADD
+    [perihal] => Permohonan Pencairan ADD
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. K-Link Nusantara
+    [upload-submit] => 
+)
+
+2025-09-26 17:20:32 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 12345645
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-26 17:23:07 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 12345645
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-26 17:24:31 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 12345645
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-26 17:25:05 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 2
+    [judul_surat] => Usulan Perubahan Data Desa
+    [perihal] => Usulan Perubahan Data Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Pesantren Kilat Merci
+    [tipe] => Surat Terbatas
+    [upload-submit] => 
+)
+
+2025-09-26 17:27:46 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 2
+    [judul_surat] => Usulan Perubahan Data Desa
+    [perihal] => Usulan Perubahan Data Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Pesantren Kilat Merci
+    [tipe] => Surat Terbatas
+    [upload-submit] => 
+)
+
+2025-09-26 17:28:23 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Koordinasi
+    [perihal] => Undangan Rapat Koordinasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [tipe] => Surat Sangat Rahasia
+    [upload-submit] => 
+)
+
+2025-09-26 17:29:03 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Koordinasi
+    [perihal] => Undangan Rapat Koordinasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [tipe] => Surat Sangat Rahasia
+    [upload-submit] => 
+)
+
+2025-09-26 17:30:00 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Konferensi Cabang PGRI
+    [upload-submit] => 
+)
+
+2025-09-26 17:30:54 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Konferensi Cabang PGRI
+    [upload-submit] => 
+)
+
+2025-09-26 17:31:29 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Register Surat Keluar (3)
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Musrenbang Desa
+    [perihal] => Undangan Musrenbang Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. K-Link Nusantara
+    [upload-submit] => 
+)
+
+2025-09-26 17:34:05 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Register Surat Keluar (3)
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Musrenbang Desa
+    [perihal] => Undangan Musrenbang Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. K-Link Nusantara
+    [upload-submit] => 
+)
+
+2025-09-26 17:34:48 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Register Surat Keluar (3)
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Musrenbang Desa
+    [perihal] => Undangan Musrenbang Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. K-Link Nusantara
+    [upload-submit] => 
+)
+
+2025-09-26 17:35:04 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_masuk
+    [tipe] => Surat Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-26
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Konferensi Cabang PGRI
+    [upload-submit] => 
+)
+
+2025-09-27 02:42:30 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Daftar_Hadir_ASN_dan_Non-ASN
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-27 02:44:11 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Daftar_Hadir_ASN_dan_Non-ASN
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-27 03:06:31 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 11111
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.091
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Inventaris Aset
+    [perihal] => Pendataan Inventaris Aset
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Dinas Pekerjaan Umum dan Tata Ruang (DPUPR)
+    [upload-submit] => 
+)
+
+2025-09-27 03:08:58 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 11111
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.091
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Inventaris Aset
+    [perihal] => Pendataan Inventaris Aset
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Dinas Pekerjaan Umum dan Tata Ruang (DPUPR)
+    [upload-submit] => 
+)
+
+2025-09-27 03:12:07 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 11111
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.091
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Inventaris Aset
+    [perihal] => Pendataan Inventaris Aset
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Dinas Pekerjaan Umum dan Tata Ruang (DPUPR)
+    [upload-submit] => 
+)
+
+2025-09-27 03:18:51 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => 222
+    [golongan] => surat_keluar
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Rekomendasi & Permohonan Penyaluran Dana Desa (Tahap I, II, Bulanan)
+    [perihal] => Rekomendasi & Permohonan Penyaluran Dana Desa (Tahap I, II, Bulanan)
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => bagian
+    [pembuat] => Umum
+    [upload-submit] => 
+)
+
+2025-09-27 03:21:33 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => 222
+    [golongan] => surat_keluar
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Rekomendasi & Permohonan Penyaluran Dana Desa (Tahap I, II, Bulanan)
+    [perihal] => Rekomendasi & Permohonan Penyaluran Dana Desa (Tahap I, II, Bulanan)
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => bagian
+    [pembuat] => Umum
+    [upload-submit] => 
+)
+
+2025-09-27 03:22:33 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => ChatGPT Image 24 Sep 2025, 13.50.08
+    [golongan] => surat_keluar
+    [tipe] => Biasa
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 6
+    [judul_surat] => Undangan Forkopimcam
+    [perihal] => Undangan Forkopimcam
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Yanlik
+    [upload-submit] => 
+)
+
+2025-09-27 03:45:47 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => arsip_kecamatan (1)
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Koordinasi
+    [perihal] => Undangan Rapat Koordinasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => Klinik Waluya Tanjungsari
+    [upload-submit] => 
+)
+
+2025-09-27 04:02:19 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Daftar_Hadir_ASN_dan_Non-ASN
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDes
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => inspektorat
+    [pembuat] => Inspektorat Daerah
+    [upload-submit] => 
+)
+
+2025-09-27 05:19:31 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Masuk_Styled_Title
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDesaaaaa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => RSUD Umar Wirahadikusumah
+    [upload-submit] => 
+)
+
+2025-09-27 05:21:39 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Masuk_Styled_Title
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDesaaaaa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => RSUD Umar Wirahadikusumah
+    [upload-submit] => 
+)
+
+2025-09-27 05:22:30 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Masuk_Styled_Title
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDesaaaaa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => RSUD Umar Wirahadikusumah
+    [upload-submit] => 
+)
+
+2025-09-27 06:00:28 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Masuk_Styled_Title
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDesaaaaa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => RSUD Umar Wirahadikusumah
+    [upload-submit] => 
+)
+
+2025-09-27 06:05:31 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Masuk_Styled_Title
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDesaaaaa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => kesehatan
+    [pembuat] => RSUD Umar Wirahadikusumah
+    [upload-submit] => 
+)
+
+2025-09-27 06:18:56 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 22222222222222
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 12345611
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Minggon
+    [perihal] => Undangan Rapat Minggon
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Santunan Anak Yatim
+    [upload-submit] => 
+)
+
+2025-09-27 06:20:15 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => keluar
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 12345644
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 6
+    [judul_surat] => Undangan Forkopimcam
+    [perihal] => Undangan Forkopimcam
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => bagian
+    [pembuat] => Umum
+    [upload-submit] => 
+)
+
+2025-09-27 06:24:24 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar
+    [golongan] => surat_keluar
+    [tipe] => Biasa
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Permohonan Izin Penelitian, Observasi, Izin Cuti
+    [perihal] => Permohonan Izin Penelitian, Observasi, Izin Cuti
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Trantib
+    [upload-submit] => 
+)
+
+2025-09-27 06:27:56 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar_Template
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 12345645
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 8
+    [judul_surat] => Usulan & Rekomendasi Pembangunan/Peningkatan Jalan
+    [perihal] => Usulan & Rekomendasi Pembangunan/Peningkatan Jalan
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Yanlik
+    [upload-submit] => 
+)
+
+2025-09-27 06:29:11 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar_Template
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 7
+    [judul_surat] => Opsen PKB & BBNKB
+    [perihal] => Opsen PKB & BBNKB
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => gabung
+    [pembuat] => Umum & Progkeu
+    [upload-submit] => 
+)
+
+2025-09-27 06:31:52 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 123456
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Surat Pengantar, Surat Pernyataan, Surat Keterangan Ahli Waris
+    [perihal] => Surat Pengantar, Surat Pernyataan, Surat Keterangan Ahli Waris
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => bagian
+    [pembuat] => Pemmas
+    [upload-submit] => 
+)
+
+2025-09-27 06:35:21 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 7
+    [judul_surat] => Inventarisasi SPPT PBB-P2 ASN
+    [perihal] => Inventarisasi SPPT PBB-P2 ASN
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => khusus
+    [pembuat] => Progkeu/Ahyar
+    [upload-submit] => 
+)
+
+2025-09-27 06:36:50 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => kel
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 9
+    [judul_surat] => Permohonan Data DKM & Marbot Masjid
+    [perihal] => Permohonan Data DKM & Marbot Masjid
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => lain
+    [pembuat] => Umum
+    [upload-submit] => 
+)
+
+2025-09-27 06:40:30 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar_Template
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 8
+    [judul_surat] => Rehabilitasi Kantor Desa, Pembangunan Sapras
+    [perihal] => Rehabilitasi Kantor Desa, Pembangunan Sapras
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => gabung
+    [pembuat] => Umum & Progkeu
+    [upload-submit] => 
+)
+
+2025-09-27 06:41:55 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Laporan_Surat_Keluar
+    [golongan] => surat_keluar
+    [tipe] => Rahasia
+    [nomor_surat] => 123456
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 6
+    [judul_surat] => Undangan Forkopimcam
+    [perihal] => Undangan Forkopimcam
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => lain
+    [pembuat] => Yanlik
+    [upload-submit] => 
+)
+
+2025-09-27 06:43:45 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 7
+    [judul_surat] => Inventarisasi SPPT PBB-P2 ASN
+    [perihal] => Inventarisasi SPPT PBB-P2 ASN
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Yanlik
+    [upload-submit] => 
+)
+
+2025-09-27 06:44:36 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => Agenda_Surat_Masuk__Tanpa_Duplikasi_
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 8
+    [judul_surat] => Usulan & Rekomendasi Pembangunan/Peningkatan Jalan
+    [perihal] => Usulan & Rekomendasi Pembangunan/Peningkatan Jalan
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Trantib
+    [upload-submit] => 
+)
+
+2025-09-27 06:45:20 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => AGENDA SURAT MASUK (3)
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 123456454
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Monev KKN Tematik
+    [perihal] => Monev KKN Tematik
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => bagian
+    [pembuat] => Pemdes
+    [upload-submit] => 
+)
+
+2025-09-27 06:46:33 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 2
+    [judul_surat] => Usulan Perubahan Data Desa
+    [perihal] => Usulan Perubahan Data Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => pesantren
+    [pembuat] => Ponpes Islam Nasional Asy-syifaa Wal Mahmuudiyyah
+    [upload-submit] => 
+)
+
+2025-09-27 06:50:58 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => WhatsApp Image 2025-09-22 at 19.57.27
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.092
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Harian Situasi
+    [perihal] => Laporan Harian Situasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. Akarsana Dipta Sandykala
+    [upload-submit] => 
+)
+
+2025-09-27 06:56:07 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.096
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Koordinasi
+    [perihal] => Undangan Rapat Koordinasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => CV. Tiga Utama
+    [upload-submit] => 
+)
+
+2025-09-27 07:00:19 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Cuplikan layar 2025-09-24 090106
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 2
+    [judul_surat] => Usulan Perubahan Data Desa
+    [perihal] => Usulan Perubahan Data Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => lainnya
+    [pembuat] => Masjid Agung Sumedang
+    [upload-submit] => 
+)
+
+2025-09-27 07:02:11 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Biasa
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 2
+    [judul_surat] => Permohonan Data
+    [perihal] => Permohonan Data
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Sekretariat Daerah (Setda) / Setda Kab. Sumedang
+    [upload-submit] => 
+)
+
+2025-09-27 07:09:35 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Harian Situasi
+    [perihal] => Laporan Harian Situasi
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => CV. Artha Amerta Jaya
+    [upload-submit] => 
+)
+
+2025-09-27 07:15:33 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.095
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Inventaris Aset
+    [perihal] => Pendataan Inventaris Aset
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia PHBI Mabes Tanjungsari
+    [upload-submit] => 
+)
+
+2025-09-27 07:16:15 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => WhatsApp Image 2025-09-22 at 19.57.27
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Bulanan Kecamatan
+    [perihal] => Laporan Bulanan Kecamatan
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Santunan Anak Yatim
+    [upload-submit] => 
+)
+
+2025-09-27 07:20:13 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => WhatsApp Image 2025-09-22 at 19.57.27
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Evaluasi Diri Desa, Lomba Desa/Kelurahan
+    [perihal] => Evaluasi Diri Desa, Lomba Desa/Kelurahan
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => seksi
+    [pembuat] => Kasi Yanlik
+    [upload-submit] => 
+)
+
+2025-09-27 07:25:04 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Pencairan ADD
+    [perihal] => Permohonan Pencairan ADD
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => vertikal
+    [pembuat] => Kodim 0610 Sumedang
+    [upload-submit] => 
+)
+
+2025-09-27 07:32:10 | Array
+(
+    [kategori] => surat_keluar
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_keluar
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 7
+    [judul_surat] => Daftar Petugas Pengelola & Pemungut PBB
+    [perihal] => Daftar Petugas Pengelola & Pemungut PBB
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => gabung
+    [pembuat] => PM
+    [upload-submit] => 
+)
+
+2025-09-27 07:34:16 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 1234564577
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Evaluasi Kegiatan Desa
+    [perihal] => Evaluasi Kegiatan Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Santunan Anak Yatim
+    [upload-submit] => 
+)
+
+2025-09-27 07:38:55 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 111.090.00
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Musrenbang Desa
+    [perihal] => Undangan Musrenbang Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => CV. Artha Amerta Jaya
+    [upload-submit] => 
+)
+
+2025-09-27 07:43:02 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.092
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Bulanan Kecamatan
+    [perihal] => Laporan Bulanan Kecamatan
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => desa
+    [pembuat] => Desa Tanjungsari
+    [upload-submit] => 
+)
+
+2025-09-27 07:44:57 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 222101226_Ijazah_PutriAyuMaulina 
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.001
+    [tanggal_surat] => 2025-09-27
+    [judul_lv1] => 4
+    [judul_surat] => Evaluasi Kegiatan Desa
+    [perihal] => Evaluasi Kegiatan Desa
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Dinas Sosial Kab. Sumedang
+    [upload-submit] => 
+)
+
+2025-10-09 17:26:20 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => test
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09.11
+    [tanggal_surat] => 2025-10-09
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Penduduk Baru
+    [perihal] => Pendataan Penduduk Baru
+    [penerima] => Administrator (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => PT. Verindo Klaras Utama
+    [upload-submit] => 
+)
+
+2025-11-01 12:38:06 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 1
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 1.111.11
+    [tanggal_surat] => 2025-11-01
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Kasi Ketenteraman dan Ketertiban (Trantib) (user)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia PHBI Mabes Tanjungsari
+    [upload-submit] => 
+)
+
+2025-11-01 14:10:36 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => 1.1wdc
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 1111111
+    [tanggal_surat] => 2025-11-01
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Inventaris Aset
+    [perihal] => Pendataan Inventaris Aset
+    [penerima] => Kasi Ketenteraman dan Ketertiban (Trantib) (user)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Konferensi Cabang PGRI
+    [upload-submit] => 
+)
+
+2025-11-01 14:17:08 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => RANCANG_BANGUN_SISTEM_INFORMASI_PAUD
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 4567890
+    [tanggal_surat] => 2025-11-01
+    [judul_lv1] => 3
+    [judul_surat] => Undangan Rapat Minggon
+    [perihal] => Undangan Rapat Minggon
+    [penerima] => Kasi Ketenteraman dan Ketertiban (Trantib) (user)
+    [pembuat_lv1] => pesantren
+    [pembuat] => Ponpes Islam Nasional Asy-syifaa Wal Mahmuudiyyah
+    [upload-submit] => 
+)
+
+2025-11-01 14:17:34 | Array
+(
+    [kategori] => 
+    [judul_manual] => 
+    [rename_file] => RANCANG_BANGUN_SISTEM_INFORMASI_PAUD
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 4567890
+    [tanggal_surat] => 2025-11-01
+    [perihal] => Undangan Rapat Minggon
+    [penerima] => Kasi Ketenteraman dan Ketertiban (Trantib) (user)
+    [upload-submit] => 
+)
+
+2025-11-01 14:23:25 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Pengolahan data
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 123456
+    [tanggal_surat] => 2025-11-01
+    [judul_lv1] => 4
+    [judul_surat] => 
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Kasi Pelayanan Publik (Yanlik) (user)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Santunan Anak Yatim
+    [upload-submit] => 
+)
+
+2025-11-02 16:21:19 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Pengolahan data
+    [golongan] => surat_masuk
+    [tipe] => Sangat Rahasia
+    [nomor_surat] => 000.090.09
+    [tanggal_surat] => 2025-11-02
+    [judul_lv1] => 2
+    [judul_surat] => Usulan Perubahan Data Desa
+    [perihal] => Usulan Perubahan Data Desa
+    [penerima] => Kasi Pelayanan Publik (Yanlik) (user)
+    [pembuat_lv1] => desa
+    [pembuat] => Desa Guntur Mekar
+    [upload-submit] => 
+)
+
+2025-11-02 17:19:24 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => perangkat kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 7
+    [tanggal_surat] => 2025-11-02
+    [judul_lv1] => 2
+    [judul_surat] => Surat Pengantar Administrasi
+    [perihal] => Surat Pengantar Administrasi
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => desa
+    [pembuat] => Desa Gudang
+    [upload-submit] => 
+)
+
+2025-11-02 17:25:15 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => perangkat kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 7
+    [tanggal_surat] => 2025-11-02
+    [judul_lv1] => 2
+    [judul_surat] => Surat Pengantar Administrasi
+    [perihal] => Surat Pengantar Administrasi
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => desa
+    [pembuat] => Desa Gudang
+    [upload-submit] => 
+)
+
+2025-11-02 17:26:20 | Array
+(
+)
+
+2025-11-02 17:27:59 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Terbatas
+    [nomor_surat] => 555
+    [tanggal_surat] => 2025-11-02
+    [judul_lv1] => 1
+    [judul_surat] => Permohonan Evaluasi R-APBDes
+    [perihal] => Permohonan Evaluasi R-APBDes
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => opd
+    [pembuat] => Badan Kesatuan Bangsa dan Politik (Kesbangpol)
+    [upload-submit] => 
+)
+
+2025-11-03 04:11:19 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Pemrograman web
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 4567890
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 2
+    [judul_surat] => Permohonan Data
+    [perihal] => Permohonan Data
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => pendidikan
+    [pembuat] => Universitas Winaya Mukti
+    [upload-submit] => 
+)
+
+2025-11-03 04:17:19 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Pemrograman web
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 4567890
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 2
+    [judul_surat] => Permohonan Data
+    [perihal] => Permohonan Data
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => pendidikan
+    [pembuat] => Universitas Winaya Mukti
+    [upload-submit] => 
+)
+
+2025-11-03 04:25:03 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => Pemrograman web
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 4567890
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 2
+    [judul_surat] => Permohonan Data
+    [perihal] => Permohonan Data
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => pendidikan
+    [pembuat] => Universitas Winaya Mukti
+    [upload-submit] => 
+)
+
+2025-11-03 05:39:28 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => perangkat kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 1
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Penduduk Baru
+    [perihal] => Pendataan Penduduk Baru
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => perusahaan
+    [pembuat] => CV. Tiga Utama
+    [upload-submit] => 
+)
+
+2025-11-03 05:50:08 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => perangkat kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Terbatas
+    [nomor_surat] => 8
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 1
+    [judul_surat] => Laporan Realisasi APBDes
+    [perihal] => Laporan Realisasi APBDes
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => pendidikan
+    [pembuat] => SMK Bina Insan Harapan (BINHAR)
+    [upload-submit] => 
+)
+
+2025-11-03 06:00:46 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => rbac
+    [golongan] => surat_masuk
+    [tipe] => Terbatas
+    [nomor_surat] => 1
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Harian Situasi
+    [perihal] => Laporan Harian Situasi
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Pesantren Kilat Merci
+    [upload-submit] => 
+)
+
+2025-11-03 06:04:02 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => rbac
+    [golongan] => surat_masuk
+    [tipe] => Terbatas
+    [nomor_surat] => 1
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Harian Situasi
+    [perihal] => Laporan Harian Situasi
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Pesantren Kilat Merci
+    [upload-submit] => 
+)
+
+2025-11-03 06:07:33 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => rbac
+    [golongan] => surat_masuk
+    [tipe] => Terbatas
+    [nomor_surat] => 1
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 4
+    [judul_surat] => Laporan Harian Situasi
+    [perihal] => Laporan Harian Situasi
+    [penerima] => Camat (admin)
+    [pembuat_lv1] => panitia
+    [pembuat] => Panitia Pesantren Kilat Merci
+    [upload-submit] => 
+)
+
+2025-11-03 06:42:56 | Array
+(
+    [kategori] => surat_masuk
+    [judul_manual] => 
+    [rename_file] => perangkat kecamatan
+    [golongan] => surat_masuk
+    [tipe] => Rahasia
+    [nomor_surat] => 1
+    [tanggal_surat] => 2025-11-03
+    [judul_lv1] => 5
+    [judul_surat] => Pendataan Penduduk Baru
+    [perihal] => Pendataan Penduduk Baru
+    [penerima] => Kasi Pelayanan Publik (Yanlik) (user)
+    [pembuat_lv1] => lainnya
+    [pembuat] => Satpol PP
+    [upload-submit] => 
+)
+

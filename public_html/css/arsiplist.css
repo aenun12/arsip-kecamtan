@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+}
+
+/* Layout 2 kolom */
+.container-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Card umum di kanan/kiri */
+.upload-box {
+    flex: 1 1 0;
+    min-width: 280px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 16px 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.upload-box h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+/* Judul & pembuat level 1–2 */
+#judul_lv1,
+#judul_lv2,
+#pembuat_lv1,
+#pembuat_lv2 {
+    font-weight: 600;
+    color: #111827;
+}
+
+/* Form arsip */
+.form-arsip {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-arsip label {
+    font-size: 13px;
+    color: #374151;
+}
+
+.form-arsip input,
+.form-arsip select,
+.form-arsip textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 13px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    box-sizing: border-box;
+}
+
+.form-arsip textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-arsip input:focus,
+.form-arsip select:focus,
+.form-arsip textarea:focus {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 1px;
+}
+
+/* Tombol simpan */
+.form-arsip button {
+    align-self: flex-start;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: none;
+    background: #0d6efd;
+    color: #ffffff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.form-arsip button:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+/* Mobile friendly */
+@media (max-width: 900px) {
+    .container-flex {
+        flex-direction: column;
+    }
+}

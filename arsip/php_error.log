@@ -1,0 +1,10 @@
+[02-Nov-2025 16:54:13 Europe/Berlin] PHP Warning:  Undefined variable $conn in E:\XAMPP\htdocs\arsip\dashboard.php on line 23
+[02-Nov-2025 16:54:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in E:\XAMPP\htdocs\arsip\dashboard.php:23
+Stack trace:
+#0 {main}
+  thrown in E:\XAMPP\htdocs\arsip\dashboard.php on line 23
+[02-Nov-2025 16:55:05 Europe/Berlin] PHP Warning:  Undefined variable $conn in E:\XAMPP\htdocs\arsip\dashboard.php on line 23
+[02-Nov-2025 16:55:05 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in E:\XAMPP\htdocs\arsip\dashboard.php:23
+Stack trace:
+#0 {main}
+  thrown in E:\XAMPP\htdocs\arsip\dashboard.php on line 23

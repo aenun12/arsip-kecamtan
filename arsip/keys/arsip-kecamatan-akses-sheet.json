@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "arsip-kecamatan",
+  "private_key_id": "4aa212660233675ad4b62bdd7fc93d6fd53619d6",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDTnfGTjP70cyib\nAXdfTAs2WJoobBxyE2lHJtGCtOpkx4A0PUhFOfWHSw2L16MaczIobX6MZR71yI2F\n0IKKW7TPEVnME5kWptKMQ7OVxXrn/Lq/qCYIVKE72g0EbRy2Yy/yOMjL0pytEGq4\nGAYrbpnziFhurJJma6R3boa8OqoTzXOC78+op2GasEeQCrK2/howykxuNKHgzQlH\nP1P5ebAois1ATO1djNV8bIn5RwlMPP8mjOWl4Co4UeMnQEk00gbgDuMPOO40wpOo\nrQ2nmiJbsdkU4fNJ6vXOc64FUmgo6L5MJE7TZk07s4NsfaDTZPNia/kD8aj6m1R4\nKGHNefMVAgMBAAECggEAGXQ3GaNtC2RKrxJnFGxmMNxJdrFCXqpdEHTn4Iv4YbTp\ng98XMVR+Zw6tC3Qdp1HR57D79tE2/yNneoARI6lSP1H79iMpV+MrEjoWgN5nIT5y\nDBmisX/UgQmCZVTmjj2yB7Wy2Wl09RAzdf9VxqWgGP3+fRl+5pjuCHuf80YvLQBi\ndLe7veij/+GOAvGXGbuxgYVXUyoCSXk3PMwBYOE0Td0DoTYk9B2FzI5sY0AQoIWa\nefXG4018wHCH6Fqr58wN0nb8nb0YrdzTJFKU+s5hdOqv9Uc3JjGXAsuGrzKUliqo\nYzPzag2rrPpOiwWQNlPHkvnIJ2c3FneuAaYcXPTyBQKBgQDqwvH959Dh3nQAs3UQ\n5H0ykFm4zjgPuUvffKVpA0nvzqZCxVoIeql7dsFGWhVuhayFl+nulednfAqOkmgx\nO3uXEflZXY26JwEWtmO5HSvPtjwK/eQ4pdkJ9ClRSVBP6zogP/69eRNDfHo3mUpV\nYPCul/NuboIvj+m5N/wKke0YowKBgQDmwvkYdn2FRYWC5ELzEGhQQQiILWd2utO5\nVIwDSgSWEQqFRuYX9gAYQgAO3FRTBPlFg5Y9ZompgTrhl2QNXzZ+ZuKMsM0gRx9n\nzOqwPMWKwN1GNzutaQn9ou+L9kJ3kCkYSaSv6V+t+/PZDEFhmTrCP+OCdYAmhL8J\nIp4Ar0fo5wKBgCM6AWniIRvjb3CzfPt97bNqqavrdcoWOeZdI8zwK2YKkjQuvOXM\n0iWumi3eUpz0/gBF3VppsAF9QXBHU88fZ9oxXkMkoKGwPJ+V2rzqPaq7Y6MameZO\nLJUryA9keuKjH2O7dpQj2NolkYlKPTc2hqcMMgD+IBbW93FNj0pevz8VAoGAHL4e\nTri7i7UMGzCZUjMx+wUOrf+Ryo0cwBHS2roGdjarK8yX7lYazuqxnSg+bJTLA6iP\nNxilfvJ0xhKYSL4aSIZCI6oF8sZJGCHC/a6kIFNDfHJ2wXO65de8pJ9IyiGvrLHH\njI2x+DbQubE4F5MBaZ6RlPdTvfh83wNr0MQEXfMCgYEA1GCnI1NBJlV3MMKvs4RJ\ntYCEKjc+a+j16s6ucaQixLEua05KNHXq0l/Ug22DLruItqvXDPqE8t9sTe5uG3WE\nr7wK/cfM3VuAIBz9J1qsGdYezNfJqAgmt6umR4d0ryjTpqjR2iOTG4+RrmWi1amt\ndQB+0CrsDskZGL9VWc4Z9eg=\n-----END PRIVATE KEY-----\n",
+  "client_email": "aksesspredsheet@arsip-kecamatan.iam.gserviceaccount.com",
+  "client_id": "102409535658635413968",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/aksesspredsheet%40arsip-kecamatan.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

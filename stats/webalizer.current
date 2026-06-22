@@ -1,0 +1,272 @@
+# Webalizer V2.23-08 Incremental Data - 06/05/2026 19:56:35
+2026 6 5 19 56 35
+48 13 27 2 7 22 79324 24 15 0
+5 1 6 1 5
+12 2 14885 6 3 2
+13 4 24112 8 9 5
+3 1 5967 3 2 2
+10 3 15210 6 4 3
+10 3 19150 5 6 3
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0
+3 0 4134 0
+4 2 8385 3
+1 0 1006 1
+0 0 0 0
+9 3 13876 4
+0 0 0 0
+3 0 3235 0
+4 1 7342 2
+0 0 0 0
+2 1 4497 2
+2 1 1544 1
+0 0 0 0
+0 0 0 0
+2 1 4497 2
+3 0 3153 1
+0 0 0 0
+2 1 4428 2
+2 0 2883 0
+3 1 6145 2
+1 0 1658 0
+0 0 0 0
+0 0 0 0
+7 2 12541 4
+0
+0
+0
+13
+0
+0
+0
+0
+0
+0
+0
+22
+0
+0
+0
+0
+0
+0
+0
+0
+1
+12
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# -urls- 
+/css/login.css
+0 1 0 1048 0 0
+/
+0 12 0 35821 14 0
+# End Of Table - urls
+# -sites- (monthly)
+74.7.244.19
+0 2 0 2502 0 0
+-
+139.59.34.59
+0 1 0 1043 1 1780414600
+/
+74.7.230.60
+0 5 0 5305 0 0
+-
+34.31.88.250
+0 1 1 0 1 1780314227
+/
+74.7.227.157
+0 1 0 795 1 1780550549
+/
+104.238.159.195
+0 2 1 4497 1 1780668300
+/
+103.59.160.213
+0 3 1 5977 1 1780378725
+/
+66.249.71.167
+0 1 0 1722 0 0
+-
+167.99.216.157
+0 1 0 1544 0 0
+-
+195.178.110.100
+0 1 0 1658 0 0
+-
+192.71.126.207
+0 1 0 1006 1 1780369942
+/
+74.7.227.52
+0 2 2 3807 1 1780550551
+/
+35.239.73.186
+0 2 1 4428 1 1780592476
+/
+74.7.244.57
+0 2 0 2046 0 0
+-
+185.6.9.148
+0 1 1 3417 1 1780513309
+/
+74.7.227.179
+0 1 1 2706 1 1780368673
+/
+74.7.175.191
+0 1 0 1251 0 0
+-
+152.53.51.118
+0 2 1 4428 1 1780627459
+/
+138.246.253.24
+0 1 0 1722 0 0
+-
+147.45.211.190
+0 3 1 5620 1 1780647282
+/
+35.222.70.101
+0 2 1 4497 1 1780308717
+/
+20.57.198.224
+0 2 0 2883 0 0
+-
+18.232.180.0
+0 4 2 9282 1 1780443888
+/
+5.133.192.184
+0 1 0 1006 1 1780513308
+/
+52.173.182.161
+0 2 0 2883 0 0
+-
+139.59.110.68
+0 1 0 1189 0 0
+-
+174.138.49.121
+0 2 0 2110 0 0
+-
+# End Of Table - sites (monthly)
+# -sites- (daily)
+104.238.159.195
+0 2 1 4497 1 1780668300
+/
+152.53.51.118
+0 2 1 4428 1 1780627459
+/
+138.246.253.24
+0 1 0 1722 0 0
+-
+147.45.211.190
+0 3 1 5620 1 1780647282
+/
+52.173.182.161
+0 2 0 2883 0 0
+-
+# End Of Table - sites (daily)
+# -referrers- 
+https://arsipkec.my.id
+0 1
+https://arsipkec.my.id/robots.txt
+0 2
+https://arsipkec.my.id/wp/xmlrpc.php
+0 2
+- (Direct Request)
+0 38
+http://arsipkec.my.id/
+0 1
+https://www.arsipkec.my.id/
+0 2
+https://www.google.com
+0 2
+# End Of Table - referrers
+# -agents- 
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Agency/93.8.2
+0 2
+Mozilla/5.0
+0 3
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.75 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+0 3
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36 Assetnote
+0 1
+Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compat
+0 10
+Mozilla/5.0 (NextF-Detector)
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.134 Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1664.3 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36
+0 1
+Mozilla/5.0 (Windows NT 6.1; U; en-GB; rv:1.9.1.6) Gecko/20091201 Firefox/3.5.6 Opera 10.51
+0 2
+Xenu Link Sleuth/1.3.8
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Viewer/99.9.8
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)
+0 4
+Mozilla/5.0 (Linux; Android 5.0.1; SCH-R970 Build/LRX22C) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.84 Mobile S
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; BuiltWith/1.4; rb.gy/xprgqj) Chr
+0 3
+Mozilla/5.0 (Linux; Android 10; MI 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.61 Mobile Safari/537.36
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+0 1
+# End Of Table - agents
+# -search strings- 
+# End Of Table - search strings
+# -usernames- 
+# End Of Table - usernames

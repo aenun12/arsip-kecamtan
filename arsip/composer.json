@@ -1,0 +1,20 @@
+{
+    "name": "ayu/arsip",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Ayu\\Arsip\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "putri ayu maulina"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "google/apiclient": "^2.18",
+        "dompdf/dompdf": "3.1"
+    }
+}

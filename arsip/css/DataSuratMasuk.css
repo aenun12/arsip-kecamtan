@@ -1,0 +1,85 @@
+/* Style khusus halaman Data Surat Masuk — tema biru */
+
+body {
+  background: #f7f9fc;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h3 {
+  text-align: center;
+  color: #0d6efd;
+  margin: 18px 0 22px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Bungkus tabel sebagai card */
+.table-wrapper {
+  max-width: 1150px;
+  margin: 0 auto 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  padding: 14px 16px;
+  overflow-x: auto;
+}
+
+/* Tabel surat masuk */
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table-wrapper thead th {
+  background: #0d6efd;
+  color: #ffffff;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 2px solid #0a58ca;
+}
+
+.table-wrapper tbody td {
+  padding: 7px 10px;
+  font-size: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+  color: #111827;
+}
+
+.table-wrapper tbody tr:nth-child(even) td {
+  background: #f9fbff;
+}
+
+.table-wrapper tbody tr:hover td {
+  background: #eef4ff;
+  transition: background 0.15s ease;
+}
+
+/* Tombol aksi di kolom terakhir — kecil */
+.table-wrapper .btn {
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  h3 {
+    font-size: 1.2rem;
+    margin: 14px 0 18px;
+  }
+
+  .table-wrapper {
+    margin: 0 8px 18px;
+    padding: 10px;
+  }
+
+  .table-wrapper table {
+    min-width: 600px;
+  }
+}

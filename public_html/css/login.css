@@ -1,0 +1,206 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0d6efd 0%, #3b82f6 40%, #f7f9fc 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Card login */
+.login-container {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 32px 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.25);
+    text-align: center;
+    width: 360px;
+    max-width: 90%;
+}
+
+/* Judul */
+.page-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0d6efd;
+    margin: 0 0 6px;
+}
+
+.page-subtitle {
+    font-size: 18px;
+    font-weight: 500;
+    color: #334155;
+    margin: 0 0 14px;
+}
+
+#form-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+/* Grup input umum */
+.input-group {
+    position: relative;
+    margin: 18px 0;
+    text-align: left;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.input-group input:focus {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 1px;
+}
+
+/* Label floating */
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 13px;
+    color: #777;
+    pointer-events: none;
+    transition: 0.2s ease;
+    background: #ffffff;
+    padding: 0 4px;
+    border-radius: 4px;
+}
+
+.input-group input:focus+label,
+.input-group input:not(:placeholder-shown)+label {
+    top: -8px;
+    font-size: 11px;
+    color: #0d6efd;
+}
+
+/* Email khusus: label kiri-kanan dan @domain di kanan */
+.email-wrapper {
+    position: relative;
+    margin: 18px 0;
+    text-align: left;
+}
+
+.email-wrapper input {
+    width: 100%;
+    padding: 12px 12px;
+    padding-right: 100px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.email-wrapper input:focus {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 1px;
+}
+
+.email-label {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    right: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #777;
+    pointer-events: none;
+}
+
+.email-text {
+    background: #ffffff;
+    padding: 0 4px;
+    border-radius: 4px;
+}
+
+.email-domain {
+    font-weight: 500;
+    color: #4285f4;
+    background: #ffffff;
+    padding: 0 4px;
+    border-radius: 4px;
+}
+
+/* Saat terisi / fokus, label naik */
+.email-wrapper input:focus+.email-label,
+.email-wrapper input:not(:placeholder-shown)+.email-label {
+    top: -8px;
+    font-size: 11px;
+    color: #0d6efd;
+}
+
+/* Tombol login utama */
+.login-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: none;
+    background: #0d6efd;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.login-btn:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+}
+
+/* Tombol alternatif (misal login Google) */
+.google {
+    width: 100%;
+    margin-top: 10px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #111827;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.google:hover {
+    background: #f3f4f6;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+/* Info kecil */
+.primary {
+    font-size: 13px;
+    color: #0d6efd;
+    margin-top: 10px;
+}
+
+.success {
+    font-size: 13px;
+    color: #16a34a;
+    margin-top: 6px;
+}
+
+/* Responsif */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 24px 18px;
+        border-radius: 14px;
+    }
+}

@@ -1,0 +1,16 @@
+clien_secret.json
+composer.json
+composer.lock
+token.json
+
+Dengan ini:
+
+index.php → login Google
+
+callback.php → simpan token
+
+list.php → tampil daftar file (nama, link, mime, permissions)
+
+backend.php → handle login redirect
+
+Semua sudah di-fix bug array/object & path
